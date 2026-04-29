@@ -365,7 +365,7 @@ const handlePaymentCompletion = (event: RevolutPayCompletionEvent) => {
 
 ### 7. Deep Link Configuration
 
-#### iOS Configuration
+### iOS
 
 To allow your app to open the Revolut retail app, you must declare the revolut URL scheme in your Info.plist file.
 
@@ -376,9 +376,13 @@ To allow your app to open the Revolut retail app, you must declare the revolut U
 </array>
 ```
 
-When the user is redirected from the Revolut app back to yours, you must pass the incoming URL to the SDK.
+When the user is redirected from the Revolut app back to yours, you must pass the incoming URL to the SDK so it can properly resolve the payment status (e.g., success, failure, or user abandoned).
 
-Your implementation depends on your app's lifecycle management. Use the UISceneDelegate method for modern, scene-based apps (the default since iOS 13), which support features like multiple windows on iPad. Use the AppDelegate method for older apps or if you have explicitly opted out of the scene-based lifecycle.
+Your implementation depends entirely on your app's lifecycle management.
+
+#### Option A: Scene-based Lifecycle (UISceneDelegate)
+
+Use this method for modern, scene-based apps (the default since iOS 13), which support features like multiple windows on iPad.
 
 ```swift
 func scene(
@@ -391,7 +395,22 @@ func scene(
 }
 ```
 
-#### Android Configuration
+#### Option B: App-based Lifecycle (AppDelegate)
+
+Use this method for apps that have explicitly opted out of the scene-based lifecycle that do not use an Application Scene Manifest.
+
+```swift
+func application(
+  _ app: UIApplication,
+  open url: URL,
+  options: [UIApplication.OpenURLOptionsKey : Any] = [:]
+) -> Bool {
+  RevolutPayKit.handle(url: url)
+  return true
+}
+```
+
+### Android
 
 #### Step 1: Configure the App Manifest
 
