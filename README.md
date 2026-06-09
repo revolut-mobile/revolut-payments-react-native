@@ -1,35 +1,38 @@
-# Revolut React Native SDKs
+# Revolut React Native payment SDK demos
 
-This repository contains demo applications for Revolut's React Native SDKs, showcasing how to integrate and use them in your React Native applications.
+This repository contains demo applications for Revolut's React Native payment SDKs, providing simple, practical examples to help you integrate Revolut's payment solutions in your mobile app.
 
-## Getting started
+> [!NOTE]
+> These are demo applications designed to show how a basic client-side SDK integration works. They use placeholder API keys and mocked order creation — you will need your own backend to create real orders via the Merchant API.
 
-Get started by cloning this repository and installing the required dependencies using
+## About
 
-##### npm
+- [**Revolut Pay Lite SDK demo**](packages/revolut-pay-lite-demo) - demonstrates how to accept Revolut Pay payments using the `RevolutPayButton` component and handle the complete payment flow.
+- [**Merchant Card Form SDK demo**](packages/revolut-merchant-card-form-demo) - demonstrates how to accept card payments using the `RevolutMerchantCardFormKit` component to present a prebuilt card entry UI.
+
+## Get started
+
+Clone this repository and install the required dependencies:
 
 ```sh
+# npm
 npm install
-```
 
-#### yarn
-
-```sh
+# Yarn
 yarn install
 ```
 
-Note: this command must be run in the root of the repository.
+> [!NOTE]
+> Run this command from the root of the repository.
 
-## Demo Applications
+## Documentation and resources
 
-### Revolut Pay Lite SDK Demo
+- [Accept Revolut Pay payments in React Native](https://developer.revolut.com/docs/guides/merchant/accept-payments/online-payments/revolut-pay/mobile/react-native) - full integration guide for the Revolut Pay Lite SDK.
+- [Accept card payments in React Native](https://developer.revolut.com/docs/guides/merchant/accept-payments/online-payments/card-payments/mobile/react-native) - full integration guide for the Merchant Card Form SDK.
+- [Revolut Merchant API reference](https://developer.revolut.com/docs/merchant/merchant-api) - explore the features of the Merchant API.
+- [Revolut Business Sandbox](https://sandbox-business.revolut.com) - create a test account and get your API keys.
+- [Test cards](https://developer.revolut.com/docs/guides/merchant/test-and-go-live/testing/test-cards) - use these to make test payments in the Sandbox environment.
 
-Located in the `packages/revolut-pay-lite-demo` directory. This demonstrates the Revolut Pay Lite SDK for accepting Revolut Pay payments in your app.
+---
 
-<b>Integration guide:</b> [here](https://github.com/revolut-mobile/revolut-payments-react-native/blob/master/packages/revolut-pay-lite-demo/README.md)
-
-### Merchant Card Form SDK Demo
-
-Located in the `packages/merchant-card-form-sdk-demo` directory. This demonstrates the Revolut Card Form SDK for collection card payment details.
-
-<b>Integration guide:</b> [here](https://github.com/revolut-mobile/revolut-payments-react-native/blob/master/packages/revolut-merchant-card-form-demo/README.md)
+© Revolut LTD
