@@ -2327,8 +2327,8 @@ __metadata:
     "@react-native/metro-config": "npm:0.81.4"
     "@react-native/new-app-screen": "npm:0.82.0"
     "@react-native/typescript-config": "npm:0.81.4"
-    "@revolut/revolut-merchant-card-form": "npm:1.1.2"
-    "@revolut/revolut-payments-core": "npm:1.1.2"
+    "@revolut/revolut-merchant-card-form": "npm:1.2.0"
+    "@revolut/revolut-payments-core": "npm:1.2.0"
     react: "npm:19.1.1"
     react-native: "npm:0.82.0"
     react-native-monorepo-config: "npm:^0.1.9"
@@ -2346,8 +2346,8 @@ __metadata:
     "@react-native/metro-config": "npm:0.81.4"
     "@react-native/new-app-screen": "npm:0.82.0"
     "@react-native/typescript-config": "npm:0.81.4"
-    "@revolut/revolut-pay-lite": "npm:1.1.2"
-    "@revolut/revolut-payments-core": "npm:1.1.2"
+    "@revolut/revolut-pay-lite": "npm:1.2.0"
+    "@revolut/revolut-payments-core": "npm:1.2.0"
     react: "npm:19.1.1"
     react-native: "npm:0.82.0"
     react-native-monorepo-config: "npm:^0.1.9"
@@ -2355,48 +2355,48 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@revolut/revolut-merchant-card-form@npm:1.1.2":
-  version: 1.1.2
-  resolution: "@revolut/revolut-merchant-card-form@npm:1.1.2"
+"@revolut/revolut-merchant-card-form@npm:1.2.0":
+  version: 1.2.0
+  resolution: "@revolut/revolut-merchant-card-form@npm:1.2.0"
   dependencies:
-    "@revolut/revolut-payments-core": "npm:^1.1.2"
+    "@revolut/revolut-payments-core": "npm:^1.2.0"
   peerDependencies:
     react: "*"
     react-native: "*"
-  checksum: 10c0/baeb43bbf160cc8e43d64d3dcf926b26a6408d1986729917750e26ada820197ddd257775704c6dbffc2c8630ab2c559c31d655a7d0ccfa99ce877df7e07fb351
+  checksum: 10c0/8807ea447977ce985ce7cb9a5c6c40208ba68696190f634f49c2362b17383320d7fe07d2d548d7d2feb00a868a8158bf43760fc921c8b5fbcbe1c6cc249bbf37
   languageName: node
   linkType: hard
 
-"@revolut/revolut-pay-core@npm:^1.1.2":
-  version: 1.1.2
-  resolution: "@revolut/revolut-pay-core@npm:1.1.2"
+"@revolut/revolut-pay-core@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "@revolut/revolut-pay-core@npm:1.2.0"
   peerDependencies:
     react: "*"
     react-native: "*"
-  checksum: 10c0/051997e433274b8b13d5dab04d90d948d196a1cfbd5941a56f4901d071866a9905b4d72ab0323be17f4ce01944221d34306e08423b46ea4913761f09c0d629ba
+  checksum: 10c0/733cc0182df476116ae4c54bb3dfc4fe08eb84d3b099fc7801aa905eeb64b6cb6d59e20a6fe81f214eb64228f97936543b8b10525ef4958b463dc219bda42e67
   languageName: node
   linkType: hard
 
-"@revolut/revolut-pay-lite@npm:1.1.2":
-  version: 1.1.2
-  resolution: "@revolut/revolut-pay-lite@npm:1.1.2"
+"@revolut/revolut-pay-lite@npm:1.2.0":
+  version: 1.2.0
+  resolution: "@revolut/revolut-pay-lite@npm:1.2.0"
   dependencies:
-    "@revolut/revolut-pay-core": "npm:^1.1.2"
-    "@revolut/revolut-payments-core": "npm:^1.1.2"
+    "@revolut/revolut-pay-core": "npm:^1.2.0"
+    "@revolut/revolut-payments-core": "npm:^1.2.0"
   peerDependencies:
     react: "*"
     react-native: "*"
-  checksum: 10c0/0a3b530944c7750ba31ab25936e7898150fe280a1be46fa31b2e217cd5dac26bd07382ef08ce51c5709c5349989e7e0df99b81edeefbe56766f8e599a96483c8
+  checksum: 10c0/761f0dc473bacdec96983446430beb6bdddf9a4b675d77fb171d8612393411a86079f0c3e2cacb48369c20d6c2097add57b4bdb902b4c6059cc6ff2c7b22c9f4
   languageName: node
   linkType: hard
 
-"@revolut/revolut-payments-core@npm:1.1.2, @revolut/revolut-payments-core@npm:^1.1.2":
-  version: 1.1.2
-  resolution: "@revolut/revolut-payments-core@npm:1.1.2"
+"@revolut/revolut-payments-core@npm:1.2.0, @revolut/revolut-payments-core@npm:^1.2.0":
+  version: 1.2.0
+  resolution: "@revolut/revolut-payments-core@npm:1.2.0"
   peerDependencies:
     react: "*"
     react-native: "*"
-  checksum: 10c0/0146a1f6a649482559ade37192fe4ee35f7766243ed5bdec48e3276f3383fbae359bf6229dea0cd5e78f2e0e19f714b589d5fd2b25ff841d26c66f7555255cb4
+  checksum: 10c0/e153ccd47fff631cf609a765abb0ebecf0baada4b5b518426e73c708baf7d35579272dc6a2081c9fba1ea9a382991cc197e56173acd8a2e033a8971155bf2b07
   languageName: node
   linkType: hard
 
